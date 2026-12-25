@@ -1,0 +1,13 @@
+{
+  "name": "tds-tactical-wave-3d",
+  "version": "1.0.0",
+  "description": "타워 디펜스 시뮬레이터: 택티컬 웨이브 3D - 배포용 서버",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
